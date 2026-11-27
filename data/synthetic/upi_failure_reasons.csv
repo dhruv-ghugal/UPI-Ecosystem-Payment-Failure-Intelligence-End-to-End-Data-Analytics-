@@ -1,0 +1,8 @@
+reason_code,failure_reason,decline_category
+TD01,Technical Timeout,Technical Decline
+TD02,Bank Server Unavailable,Technical Decline
+TD03,Network Connectivity Issue,Technical Decline
+TD04,NPCI Switch Latency,Technical Decline
+BD01,Insufficient Balance,Business Decline
+BD02,Invalid UPI PIN,Business Decline
+BD03,Transaction Limit Exceeded,Business Decline

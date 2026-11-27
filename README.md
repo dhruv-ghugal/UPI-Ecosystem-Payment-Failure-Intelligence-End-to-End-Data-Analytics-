@@ -164,8 +164,8 @@ upi-failure-intelligence/
 
 ### Step 1: Clone the Repository
 ```bash
-git clone [https://github.com/dhruv-ghugal/upi-failure-intelligence.git](https://github.com/dhruv-ghugal/upi-failure-intelligence.git)
-cd upi-failure-intelligence
+git clone https://github.com/dhruv-ghugal/UPI-Ecosystem-Payment-Failure-Intelligence-End-to-End-Data-Analytics-.git
+cd UPI-Ecosystem-Payment-Failure-Intelligence-End-to-End-Data-Analytics-
 ```
 
 ### Step 2: Install Python Dependencies
@@ -218,4 +218,4 @@ Run the Jupyter notebooks inside `notebooks/` sequentially:
 **Dhruv Ghugal**  
 * Data Science & Analytics Enthusiast  
 * GitHub: [@dhruv-ghugal](https://github.com/dhruv-ghugal)  
-* Repository: [upi-failure-intelligence](https://github.com/dhruv-ghugal/upi-failure-intelligence)
+* Repository: [UPI-Ecosystem-Payment-Failure-Intelligence-End-to-End-Data-Analytics-](https://github.com/dhruv-ghugal/UPI-Ecosystem-Payment-Failure-Intelligence-End-to-End-Data-Analytics-)
